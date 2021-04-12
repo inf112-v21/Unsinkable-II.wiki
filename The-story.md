@@ -1,0 +1,1 @@
+The Unsinkable-II team is one of multiple teams that during the Spring of 2021 worked on the RoboRally App as a part of they're Bachelor degree at the University of Bergen. The Team was constructed semi-randomly by group-leaders in the INF112 class of Spring 2021,
