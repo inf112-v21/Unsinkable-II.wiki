@@ -6,7 +6,3 @@ Unsinkable-II name was proposed from group member and _______ Vegard Haugland at
 
 ## The methodology
 
-## Minutes from the first sprint
-All minutes is written in Norwegian. The minutes follows the teams triumphs and problems in minute detail. on this page is an abridged version of the events.
-
-### Sprint1
