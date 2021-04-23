@@ -5,6 +5,7 @@ Teamet har fått navnet Unsinkable-II.
 De ulike medlemmene har dokumentert sin kompetanse i The dev Team.
 
 Temet har fordelt seg i følgende roller:
+
 CCO – Inge Halvorsen
 
 Som CCO skal Halvorsen ha hovedansvar for møter, referat og møteinnkallelser. Vi har valgt å bruke denne rolle for å sikre at alle møter har referat, at gruppen til en hver tid er oppdatert på de møter som kommer, og sporbarhet.
