@@ -6,14 +6,7 @@ Teamet har gjennom prosjektet jobbet utelukkende på nett. Dette har medført at
 
 I begynnelsen av prosjektet førte denne ujevne fordelingen av deltakelsen til en del gnisninger innad i teamet. Dette ble løst med klar kommunikasjon mellom gruppemedlemmene. 
 
-Teamet la til grunn fire grunnpilarer:
-
-    • **Jeg.** Medlemmene i teamet er åpne og respekterer seg selv. 
-    • **Andre.** Medlemmene i gruppen er flinke til å inkludere andre grupepr, og kunder (herunder undervisningsassistent). 
-    • **Bidra.** Deltagerne er flinke til å dele, tilføre viktige fakta og diskutere ulike løsninger 
-    • **Spørre.** Medlemmene i gruppen er nysgjerrige, undersøkelsen og stiller mange spørsmål. 
-
-Med disse grunnpilarene i ryggen, har teamet kunne jobbet mot ett felles mål, der en til en hver tid har sett mot det best mulige sluttresultatet. Som kommer frem fra referatene har dette også ført til lange, og ofte omstendelige møter.
+Teamet la til grunn et ønske om å gi hvert teammedlem mulighet til å utvikle, utforske og være delaktig i prosjektet. Det har også vært ett ledende mål å lage ett prosjekt som, i sin natur, følger prinsippet om "Open Source"; slik at eventuelle andre team skal kunne undersøke, og hente inspirasjon fra prosjektet. Dette har ført til lange, og omfattende, møter, slik som det kommer frem av møtereferatene.
 
 I motsetning til hva vi har fått kommunisert fra andre team, har Unsinkable-II hatt en strikt gruppestruktur med klar ansvarsfordeling. Dette har gjort at prosjektet har en gjennomgående struktur, der hver prosjektdeltaker har tatt ansvar for sitt eget område, og dermed kunne konsertere seg om dette. Dette var et bevist valg i metodikk, da en i ett prosjekt i ett profesjonelt miljø, slik gruppen forstår det, gjerne har klare ansvarsfordeling innad i gruppen.
 
