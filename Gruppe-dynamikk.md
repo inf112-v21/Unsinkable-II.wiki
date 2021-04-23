@@ -7,16 +7,15 @@ De ulike medlemmene har dokumentert sin kompetanse i The dev Team.
 Temet har fordelt seg i følgende roller:
 
 CCO – Inge Halvorsen
-
 Som CCO skal Halvorsen ha hovedansvar for møter, referat og møteinnkallelser. Vi har valgt å bruke denne rolle for å sikre at alle møter har referat, at gruppen til en hver tid er oppdatert på de møter som kommer, og sporbarhet.
+
 CIO – Daniel Liland
-
 Som CIO har Liland ansvar for prosess og planlegging av prosjektet. Vi har valgt å ha en ansvarlig for prosessplanlegging fordi det er nødvendig at en person er ansvarlig for at vi har en felles oppdatert oversikt over prosjektet, og følger planen vi har laget i plenum.
+
 CTO – Jonas Valen
-
 Som CTO har Valen ansvar for at programmet blir utviklet etter de planer og prosesser som allerede er avklart i gruppen. Vi har valgt å ha en ansvarlig for programutvikling fordi kodestandard og syntaks skal følge den strukturen vi har blitt enige om i plenum.
-Gamemaster – Vegard Haugland
 
+Gamemaster – Vegard Haugland
 Som Gamemaster har Haugland ansvar for at spillet følger de spilleregler som er satt for spillet. Vi har valgt å ha en ansvarlig for spillereglene fordi spill logikk er vanskelig å ha oversikt over.
 Redaksjon – Samlet gruppe
 
