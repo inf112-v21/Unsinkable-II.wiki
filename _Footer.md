@@ -1,4 +1,8 @@
 # Contents
+* [[Developer Team]]
+* [[Gruppe dynamikk]]
+* [[Installation instruction]]
+
 <details><summary>Minutes of Meeting</summary>
 
 * [[02.01.21]]  
@@ -14,7 +18,3 @@
 * [[04.12.21]]
 
 </details>
-
-* [[Developer Team]]
-* [[Gruppe dynamikk]]
-* [[Installation instruction]]
