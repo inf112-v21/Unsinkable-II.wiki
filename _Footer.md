@@ -13,6 +13,8 @@
 * [[03.22.21]]
 * [[04.12.21]]
 
-[[Developer Team]]
-[[Gruppe dynamikk]]
-[[Installation instruction]]
+</details>
+
+* [[Developer Team]]
+* [[Gruppe dynamikk]]
+* [[Installation instruction]]
