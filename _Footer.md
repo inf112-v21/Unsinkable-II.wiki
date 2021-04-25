@@ -2,7 +2,7 @@
 * [[Developer Team]]
 * [[Gruppe dynamikk]]
 * [[Installation instruction]]
-* [[MAking Levels]]
+* [[Level design]]
 
 <details><summary>Minutes of Meeting</summary>
 
