@@ -28,4 +28,6 @@
 
 </details>
 
-[Game Flowchart] (https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/RoboRally%20Flowchart.pdf) 
+
+
+[Game Flowchart](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/RoboRally%20Flowchart.pdf)
