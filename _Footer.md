@@ -19,3 +19,9 @@
 * [[04.12.21]]
 
 </details>
+
+</details><summary> Evolution of Class Diagram </summary>
+
+[Class diagram Sprint 1](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram1.pdf)
+
+</details>
