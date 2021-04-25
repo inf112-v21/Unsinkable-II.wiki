@@ -20,11 +20,11 @@
 
 </details>
 
-</details><summary> Evolution of Class Diagram </summary>
+<details><summary>Evolution of Class Diagram</summary>
 
-[Class diagram Sprint 1](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram1.pdf) <br />
-[Class diagram Sprint 2](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram2.pdf) <br />
-[Class diagram Sprint 3](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram3.pdf)
+* [Class diagram Sprint 1](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram1.pdf) <br />
+* [Class diagram Sprint 2](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram2.pdf) <br />
+* [Class diagram Sprint 3](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/ClassDiagram3.pdf)
 
 </details>
 
