@@ -31,8 +31,9 @@ Have worked with web development since 2018. Along with many hobby projects.
 -   MNF130, MAT111
 
 ### Jonas Valen
-UiB courses, "KATTIS", and hobby projects.
-Limited experience setting up and managing Linux servers with deployed roborally.game/webapp projects.
+Learned programming though UiB courses, "KATTIS", and small hobby projects.
+
+Limited experience setting up and managing various Linux servers.
 
 **Related courses taken:**
 -   INF 100, 101, 102, 115, 122, 140
