@@ -7,3 +7,9 @@ In this Wiki you will find the documentation from the Unsinkable-II team, while 
 The goal of the RoboRallyApp was to make an app that would be able to simulate the RoboRally board game.
 
 Version 1 is live!
+
+The Best Robo Rally App in the world! - Jerremy Clarkson
+
+Fie, This is magick I say! - Will Shakespear
+
+I only play apps that I written myself. - J.R.R. Tolkien
