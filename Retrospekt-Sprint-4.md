@@ -8,7 +8,7 @@ I begynnelsen av prosjektet førte denne ujevne fordelingen av deltakelsen til e
 
 Teamet la til grunn et ønske om å gi hvert teammedlem mulighet til å utvikle, utforske og være delaktig i prosjektet. Det har også vært ett ledende mål å lage ett prosjekt som, i sin natur, følger prinsippet om "Open Source"; slik at eventuelle andre team skal kunne undersøke, og hente inspirasjon fra prosjektet. Dette har ført til lange, og omfattende, møter, slik som det kommer frem av møtereferatene.
 
-I motsetning til hva vi har fått kommunisert fra andre team, har Unsinkable-II hatt en strikt gruppestruktur med klar ansvarsfordeling. Dette har gjort at prosjektet har en gjennomgående struktur, der hver prosjektdeltaker har tatt ansvar for sitt eget område, og dermed kunne konsertere seg om dette. Dette var et bevist valg i metodikk, da en i ett prosjekt i ett profesjonelt miljø, slik gruppen forstår det, gjerne har klare ansvarsfordeling innad i gruppen.
+Unsinkable-II har hatt en strikt gruppestruktur med klar ansvarsfordeling. Dette har gjort at prosjektet har en gjennomgående struktur, der hver prosjektdeltaker har tatt ansvar for sitt eget område, og dermed kunne konsertere seg om dette. Dette var et bevist valg i metodikk, da en i ett prosjekt i ett profesjonelt miljø, slik gruppen forstår det, gjerne har klare ansvarsfordeling innad i gruppen.
 
 Gjennom prosjektet har det blitt kommentert fra de ulike gruppemedlemmer hvordan prosjektet har gitt grobunn for ny kunnskap. Ved endt prosjekt kan gruppemedlemmene skilte med kunnskaper innen UX, grafikk, applikasjoner med tilgang for flere brukere, og koding av applikasjoner med flere tråder. Innen testing har gruppen fått kunnskap om «mocking», og en har også sett på muligheten for animasjon.
 
