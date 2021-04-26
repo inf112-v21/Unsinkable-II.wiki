@@ -3,6 +3,7 @@
 * [[Gruppe dynamikk]]
 * [[Installation instruction]]
 * [[Level design]]
+* [Game Flowchart](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/RoboRally%20Flowchart.pdf)
 
 <details><summary>Minutes of Meeting</summary>
 
@@ -31,4 +32,3 @@
 
 
 
-[Game Flowchart](https://github.com/inf112-v21/Unsinkable-II/blob/Development/wikiAssets/RoboRally%20Flowchart.pdf)
