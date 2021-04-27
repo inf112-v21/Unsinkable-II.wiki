@@ -20,7 +20,7 @@ Som en konklusjon kan vi si at gruppen er fornøyd med arbeidet som er gjort gje
 
 For Unsinkable-II
 
-_Inge Amdal Halvorsen_
-_Daniel Liand_
-_Vegard Haugland_
+_Inge Amdal Halvorsen_,
+_Daniel Liand_,
+_Vegard Haugland_,
 _Jonas Valen_
