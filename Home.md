@@ -13,3 +13,5 @@ Version 1 is live!
      Fie, This is magick I say! - Will Shakespear
 
      I only play apps that I've written myself. - J.R.R. Tolkien
+
+     Those who can imagine anything, can create the impossible. ― Alan Turing
