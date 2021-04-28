@@ -13,14 +13,15 @@ Levels are designed in Tiled with custom tileset.
 
 1.  Player
 2.  Wall
-3.  LaserWall
-4.  Laser
-5.  Conveyor
-6.  Pusher
-7.  Gear
-8.  Upgrade
-9.  Repair
-10. Hole
-11. Flag
-12. Start
-13. Board
+3.  Pusher
+4.  LaserWall
+5.  Laser
+6.  LaserDouble
+7.  Conveyor
+8.  Gear
+9.  Upgrade
+10. Repair
+11. Hole
+12. Flag
+13. Start
+14. Board
