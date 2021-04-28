@@ -5,7 +5,7 @@ Levels are designed in Tiled with custom tileset.
 1.  Each board is constructed in layers.
 2.  Each type of object should only exist in its own layer.
 3.  Player layer must be the top layer.
-4.  Wall, Pusher, LaserWall, Laser layers must directly follow the Player layer.
+4.  Wall, Pusher, LaserWall, Laser, LaserDouble layers must directly follow the Player layer.
 5.  Board must be the bottom layer.
 
 ## Layers In Order 
